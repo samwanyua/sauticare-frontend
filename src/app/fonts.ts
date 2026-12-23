@@ -20,7 +20,6 @@ const publicSans = {
 
 const fonts = { publicSans, poppins } as const;
 
-//
 type Fonts = typeof fonts;
 type FontPublicSans = typeof publicSans;
 type FontPoppins = typeof poppins;
