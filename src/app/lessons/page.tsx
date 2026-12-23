@@ -95,7 +95,6 @@ export default function LessonsPage() {
       )}
 
       {/* Filters */}
-      {/* Filters - COMPLETELY REDESIGNED */}
 <Card elevation={2} sx={{ mb: 4 }}>
   <CardContent sx={{ p: 4 }}>
     <Typography variant="h6" fontWeight={600} sx={{ mb: 3 }}>
