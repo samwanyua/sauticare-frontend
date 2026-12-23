@@ -14,7 +14,7 @@ The app works **online and offline**, supports **Kenyan English and Swahili**, a
 -  **Micro-lessons** – focused on everyday vocabulary: ex. fruits, foods, and hygiene practices.  
 -  **Offline-first design** – local storage with sync when internet is available  
 -  **Teacher/Guardian Dashboard** – progress tracking, transcripts, and feedback reports.  
--  **Privacy & Ethics** – anonymized, consent-based data collection; no commercial exploitation.  
+-  **Privacy & Ethics** – anonymized, consent-based data collection; no commercial exploitations.  
 
 ---
 
