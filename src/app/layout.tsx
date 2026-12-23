@@ -60,7 +60,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
           <AuthProvider>
             <Navbar />
-            {/* Remove Container wrapper - let each page control its own layout */}
             <main>{children}</main>
           </AuthProvider>
         </ThemeProvider>
