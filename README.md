@@ -9,8 +9,8 @@ The app works **online and offline**, supports **Kenyan English and Swahili**, a
 
 ##  Features
 
-- **ASR-powered speech tutor** – speech-to-text transcription with pronunciation assessment.  
--  **TTS lesson playback** – plays target nutrition & hygiene phrases for learners to repeat.  
+- **ASR-powered speech tutor** – speech-to-text transcription with pronunciation assessment 
+-  **TTS lesson playback** – plays target nutrition & hygiene phrases for learners to repeat
 -  **Micro-lessons** – focused on everyday vocabulary: ex. fruits, foods, and hygiene practices.  
 -  **Offline-first design** – local storage with sync when internet is available.  
 -  **Teacher/Guardian Dashboard** – progress tracking, transcripts, and feedback reports.  
