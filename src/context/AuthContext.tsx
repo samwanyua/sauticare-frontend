@@ -4,7 +4,7 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import { getCurrentUser } from '@/utils/api';
 
 interface User {
-  id: string;          // UUID (not number)
+  id: string;          // UUID 
   full_name: string;
   email: string;
   role?: string;
