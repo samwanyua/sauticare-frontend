@@ -52,7 +52,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     initializeAuth();
   }, []);
 
-  // 🔹 Login
+  // Login
   const login = async (newToken: string) => {
     try {
       setLoading(true);
