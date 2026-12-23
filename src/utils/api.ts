@@ -124,8 +124,6 @@ export async function refreshToken(refreshToken: string) {
   return res.json();
 }
 
-// Add to existing api.ts
-
 /* -------------------------------- VOICE -------------------------------- */
 
 export async function uploadVoiceSample(file: File) {
