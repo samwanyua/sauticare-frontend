@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               },
               body: {
                 backgroundImage: `
-                  radial-gradient(at 47% 33%, hsla(268, 38%, 58%, 1.00) 0, transparent 59%),
+                  radial-gradient(at 47% 33%, hsla(268, 34%, 63%, 1.00) 0, transparent 59%),
                   radial-gradient(at 82% 65%, hsl(300, 100%, 96%) 0, transparent 55%),
                   url(${url})
                 `,
