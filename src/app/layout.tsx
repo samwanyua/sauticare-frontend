@@ -11,7 +11,7 @@ const theme = createTheme({
   palette: {
     mode: "light",
     primary: { main: "#000" },
-    secondary: { main: "#9c27b0" },
+    secondary: { main: "#90559bff" },
   },
   typography: {
     fontFamily: poppins.fontFamily,
