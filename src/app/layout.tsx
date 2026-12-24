@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 padding: 0,
                 overflowX: "hidden",
                 fontFamily: poppins.fontFamily,
-                fontWeight: poppins.fontWeights?.[400] ?? 400,
+                fontWeight: poppins.fontWeights?.[300] ?? 400,
               },
               "&::-webkit-scrollbar": {
                 display: "none",
