@@ -236,7 +236,7 @@ export default function LessonsPage() {
 
                   <Typography
                     variant="body2"
-                    color="text.secondary"
+                    color="text.primary"
                     sx={{ mb: 2 }}
                   >
                     {lesson.description}

@@ -10,11 +10,13 @@ import {
   Tabs,
   Tab,
 } from '@mui/material';
+
 import {
   getDashboardAnalytics,
   getProgressTrend,
   getAchievements,
 } from '@/utils/api';
+
 import {
   StatCard,
   PerformanceBreakdown,
@@ -22,6 +24,7 @@ import {
   AchievementStats,
   AchievementsList,
 } from '@/components/analytics';
+
 import SchoolIcon from '@mui/icons-material/School';
 import TimerIcon from '@mui/icons-material/Timer';
 import TrendingUpIcon from '@mui/icons-material/TrendingUp';
